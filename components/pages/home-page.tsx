@@ -92,6 +92,16 @@ type HomePageProps = {
   locale: Locale
 }
 
+const downloadFacts: Record<Locale, string> = {
+  en: "Solora is an iOS app: download it free from the App Store for iPhone and iPad, with Apple Watch and Mac support. Optional in-app purchases unlock extra features. There is no Android or APK version.",
+  es: "Solora es una app para iOS: descárgala gratis en el App Store para iPhone y iPad, con soporte para Apple Watch y Mac. Las compras dentro de la app desbloquean funciones extra. No hay versión para Android ni APK.",
+  fr: "Solora est une app iOS : téléchargez-la gratuitement sur l’App Store pour iPhone et iPad, avec prise en charge de l’Apple Watch et du Mac. Des achats intégrés optionnels débloquent des fonctions supplémentaires. Il n’existe pas de version Android ni d’APK.",
+  it: "Solora è un’app iOS: scaricala gratis dall’App Store per iPhone e iPad, con supporto per Apple Watch e Mac. Gli acquisti in-app opzionali sbloccano funzioni extra. Non esiste una versione Android né un APK.",
+  de: "Solora ist eine iOS-App: kostenlos im App Store für iPhone und iPad, mit Unterstützung für Apple Watch und Mac. Optionale In-App-Käufe schalten zusätzliche Funktionen frei. Es gibt keine Android- oder APK-Version.",
+  pt: "O Solora é um app para iOS: baixe grátis na App Store para iPhone e iPad, com suporte para Apple Watch e Mac. Compras opcionais no app liberam recursos extras. Não existe versão para Android nem APK.",
+  zh: "Solora 是一款 iOS 应用：可在 App Store 免费下载，支持 iPhone、iPad、Apple Watch 和 Mac。可选的 App 内购买可解锁更多功能。目前没有 Android 版本或 APK。",
+}
+
 export function HomePage({ locale }: HomePageProps) {
   const [currentScreen, setCurrentScreen] = useState(0)
   const content = getHomeContent(locale)
@@ -115,14 +125,38 @@ export function HomePage({ locale }: HomePageProps) {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Organization",
+                "@id": `${siteConfig.url}/#organization`,
+                name: siteConfig.name,
+                url: `${siteConfig.url}/`,
+                logo: absoluteUrl(siteConfig.icon),
+                founder: { "@type": "Person", name: siteConfig.author },
+                sameAs: [siteConfig.appStoreUrl],
+              },
+              {
+                "@type": "WebSite",
+                "@id": `${siteConfig.url}/#website`,
+                name: siteConfig.name,
+                url: `${siteConfig.url}/`,
+                publisher: { "@id": `${siteConfig.url}/#organization` },
+                inLanguage: ["en", "es", "fr", "it", "de", "pt", "zh"],
+              },
+              {
             "@type": "WebPage",
             name: content.title,
             description: content.description,
             url: localizedUrl(locale, "/"),
             inLanguage: locale,
+            isPartOf: { "@id": `${siteConfig.url}/#website` },
+            about: { "@id": `${siteConfig.url}/#app` },
             mainEntity: {
               "@type": "MobileApplication",
+              "@id": `${siteConfig.url}/#app`,
               name: siteConfig.name,
+              alternateName: ["Solora app", "Sunset Prediction AI : Solora"],
+              publisher: { "@id": `${siteConfig.url}/#organization` },
               applicationCategory: "UtilitiesApplication",
               operatingSystem: ["iOS", "iPadOS", "watchOS", "macOS"],
               downloadUrl: siteConfig.appStoreUrl,
@@ -137,6 +171,8 @@ export function HomePage({ locale }: HomePageProps) {
               },
               screenshot: onboardingScreens.map((screen) => absoluteUrl(`/${screen.image}`)),
             },
+              },
+            ],
           }),
         }}
       />
@@ -388,6 +424,7 @@ export function HomePage({ locale }: HomePageProps) {
                   <div className="space-y-4">
                     <h2 className="text-3xl font-bold md:text-5xl lg:text-6xl">{content.downloadHeading}</h2>
                     <p className="text-xl opacity-90 md:text-2xl">{content.downloadBody}</p>
+                    <p className="mx-auto max-w-2xl text-base opacity-75 md:text-lg">{downloadFacts[locale]}</p>
                   </div>
 
                   <Button

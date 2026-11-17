@@ -149,7 +149,7 @@ export function SeoFeaturePage({
           <div className="space-y-6">
             <Badge className="border-[#E6786E]/20 bg-[#E6786E]/15 text-[#F4B4AE]">{eyebrow}</Badge>
             <div className="space-y-4">
-              <h1 className="text-4xl font-bold leading-tight md:text-6xl">{title}</h1>
+              <h1 className="text-4xl font-bold leading-tight md:text-6xl">{title.replace(/\s*\|\s*Solora$/, "")}</h1>
               <p className="max-w-2xl text-lg leading-relaxed text-white/75 md:text-xl">{description}</p>
             </div>
             <div className="flex flex-col gap-3 sm:flex-row">

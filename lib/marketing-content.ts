@@ -213,7 +213,7 @@ export const uiDictionary: Record<AuthoredLocale, UiDictionary> = {
 
 export const homeContent: Record<AuthoredLocale, HomeContent> = {
   en: {
-    title: "Sunset & Sunrise Forecast App for Photographers | Solora",
+    title: "Solora: Sunset & Sunrise Forecast App for iPhone",
     description:
       "Plan sunrise, sunset and golden hour with Solora. Compare weather and saved locations, preview the Sun’s path, and plan your next shoot on Apple devices.",
     heroHeadingLine1: "Plan better sunrises,",
@@ -265,7 +265,7 @@ export const homeContent: Record<AuthoredLocale, HomeContent> = {
     downloadBody: "Plan your next sunrise or sunset with timing, weather and location context.",
   },
   es: {
-    title: "App de previsión de amanecer y atardecer | Solora",
+    title: "Solora: app de previsión de amanecer y atardecer",
     description:
       "Planifica amanecer, atardecer y hora dorada con Solora. Compara meteorología y ubicaciones y consulta la trayectoria solar antes de fotografiar.",
     heroHeadingLine1: "Planifica el amanecer,",
@@ -421,7 +421,7 @@ export const homeContent: Record<AuthoredLocale, HomeContent> = {
     downloadBody: "Scarica l’app e inizia a pianificare con le migliori previsioni basate sull’IA.",
   },
   de: {
-    title: "Solora | App für Sonnenaufgang, Sonnenuntergang, Mondphasen und Aurora",
+    title: "Solora | App für Sonnenaufgang, Sonnenuntergang & Mondphasen",
     description:
       "Plane Sonnenaufgang, Sonnenuntergang, Golden Hour, Mondphasen, Aurora, Milchstraßen-Sichtbarkeit, Gezeiten und große astronomische Ereignisse mit Solora.",
     heroHeadingLine1: "Plane den Himmel,",
@@ -1466,7 +1466,7 @@ const derivedUiDictionary: Record<"pt" | "zh", UiDictionary> = {
 
 const derivedHomeContent: Record<"pt" | "zh", HomeContent> = {
   pt: {
-    title: "Solora | App de nascer do sol, pôr do sol, fases da lua e aurora",
+    title: "Solora | App de nascer e pôr do sol, fases da lua e auroras",
     description: "Planeje nascer do sol, pôr do sol, golden hour, fases da lua, auroras, Via Láctea, marés e grandes eventos astronômicos com o Solora.",
     heroHeadingLine1: "Planeje o céu,",
     heroHeadingLine2: "acerte o momento",
