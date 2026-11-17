@@ -20,6 +20,8 @@ const staticRoutes = [
 ]
 
 const priorityBlogSlugs = new Set([
+  "total-solar-eclipse-august-2027",
+  "astronomical-events-2027",
   "total-solar-eclipse-august-2026",
   "astronomical-events-2026",
   "aurora-forecast-2026",
@@ -59,7 +61,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: localizedUrl(locale, route),
       lastModified: new Date(articleModifiedDates[post.slug] ?? post.publishDate),
       changeFrequency: "monthly" as const,
-      priority: post.slug === "total-solar-eclipse-august-2026" ? 0.9 : 0.75,
+      priority: post.slug === "total-solar-eclipse-august-2027" ? 0.9 : 0.75,
       alternates: {
         languages: buildLanguageAlternates(route, availableLocales),
       },

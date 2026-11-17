@@ -5,7 +5,7 @@
 Official website: https://www.solora.app/
 Developer: Antonio Jose Martinez Sanchez
 App Store: https://apps.apple.com/app/id6502008343
-This directory was updated on October 6, 2026. The linked pages are the primary public references; this file is a navigation aid, not a live forecast or API.
+This directory was updated on November 17, 2026. The linked pages are the primary public references; this file is a navigation aid, not a live forecast or API.
 
 ## Product and planning tools
 
@@ -23,10 +23,17 @@ This directory was updated on October 6, 2026. The linked pages are the primary 
 - [Golden hour photography guide](https://www.solora.app/blog/golden-hour-photography-guide/): Light direction, timing and practical camera starting points.
 - [Cloud cover for sunset photography](https://www.solora.app/blog/weather-patterns-sky-photography/): Read weather variables together and prepare a backup plan.
 
+## Astronomy events
+
+- [Total solar eclipse 2 August 2027 in Spain](https://www.solora.app/blog/total-solar-eclipse-august-2027/): Where totality reaches Spain, IGN times and durations for Cádiz, Tarifa, Málaga, Ceuta and Melilla, and a photography plan.
+- [Astronomical events 2027](https://www.solora.app/blog/astronomical-events-2027/): Eclipses, meteor showers with Moon conditions, the January supermoon, oppositions and solstices.
+
 ## Spanish
 
 - [App de amanecer y atardecer](https://www.solora.app/es/sunrise-sunset-app/)
 - [Cómo predecir un atardecer de colores](https://www.solora.app/es/blog/sunset-quality-prediction-guide/)
+- [Eclipse total del 2 de agosto de 2027 en España](https://www.solora.app/es/blog/total-solar-eclipse-august-2027/)
+- [Calendario astronómico 2027](https://www.solora.app/es/blog/astronomical-events-2027/)
 - [Fotografía en hora dorada](https://www.solora.app/es/blog/golden-hour-photography-guide/)
 - [Nubosidad para fotografiar el atardecer](https://www.solora.app/es/blog/weather-patterns-sky-photography/)
 
