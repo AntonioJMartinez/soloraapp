@@ -92,7 +92,8 @@ export function BlogIndexPage({ locale }: BlogIndexPageProps) {
                     <p className="text-sm leading-relaxed text-white/70">{post.excerpt}</p>
                     <Link href={localizeAvailablePath(locale, `/blog/${post.id}`)} className="inline-flex items-center gap-1 text-sm font-medium text-[#E6786E]">
                       {ui.readMore}
-                      <ArrowRight className="h-4 w-4" />
+                      <span className="sr-only">: {post.title}</span>
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
                     </Link>
                   </CardContent>
                 </Card>
