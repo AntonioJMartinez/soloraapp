@@ -46,7 +46,14 @@ jobs:
 
       - name: Validate exported SEO signals
         run: pnpm run seo:validate
-        
+
+      - name: Lighthouse CI
+        uses: treosh/lighthouse-ci-action@v12
+        with:
+          configPath: ./.lighthouserc.json
+          temporaryPublicStorage: true
+          uploadArtifacts: true
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
         with:
@@ -67,3 +74,17 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Notify IndexNow (Bing, Yandex, Seznam, Naver)
+        continue-on-error: true
+        env:
+          SITE: https://www.solora.app
+          INDEXNOW_KEY: e09475d7cc82799718ab5fdfb3b67ef3
+        run: |
+          sleep 60
+          curl -fsSL "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' > urls.txt
+          jq -n --arg host "${SITE#https://}" --arg key "$INDEXNOW_KEY" --arg loc "$SITE/$INDEXNOW_KEY.txt" \
+            --rawfile urls urls.txt \
+            '{host: $host, key: $key, keyLocation: $loc, urlList: ($urls | split("\n") | map(select(length > 0)))}' > payload.json
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code} for $(wc -l < urls.txt) URLs\n" \
+            -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data @payload.json

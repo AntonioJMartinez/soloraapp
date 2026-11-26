@@ -25,3 +25,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# SEO snapshots: CSVs are committed on purpose so trends can be diffed over
+# time, but keyword probes are scratch output.
+/seo-data/bing/keywords
+
+# Lighthouse CI scratch output
+/.lighthouseci

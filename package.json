@@ -4,9 +4,12 @@
   "private": true,
   "scripts": {
     "build": "next build",
-    "export": "next build",
     "dev": "next dev",
+    "export": "next build",
     "lint": "next lint",
+    "seo:bing": "node scripts/seo-data/bing-fetch.mjs",
+    "seo:gsc": "node scripts/seo-data/gsc-fetch.mjs",
+    "seo:lighthouse": "npx --yes @lhci/cli@0.14.0 autorun --config=.lighthouserc.json",
     "seo:validate": "node scripts/validate-seo-export.mjs",
     "start": "next start"
   },
