@@ -1,6 +1,7 @@
 import { Locale } from "@/lib/i18n"
 import { photographyGuides, sunsetGuide } from "@/lib/photography-guides"
 import { astronomicalEvents2027, eclipse2027 } from "@/lib/articles-2027"
+import { geminidMeteorShower } from "@/lib/articles-meteors"
 
 type AuthoredLocale = Exclude<Locale, "pt" | "zh">
 
@@ -63,6 +64,7 @@ export const articleModifiedDates: Partial<Record<string, string>> = {
   "sunset-quality-prediction-guide": "2026-11-08",
   "total-solar-eclipse-august-2027": "2026-11-17",
   "astronomical-events-2027": "2026-11-17",
+  "geminid-meteor-shower": "2026-11-26",
 }
 
 const readTimeLabel: Record<Locale, string> = {
@@ -1356,7 +1358,13 @@ const astronomicalEvents2027Article = article(
   { en: astronomicalEvents2027.en, es: astronomicalEvents2027.es, fr: astronomicalEvents2027.en, it: astronomicalEvents2027.en, de: astronomicalEvents2027.en },
 )
 
-export const blogArticles = [...manualBlogArticles, ...generatedBlogArticles, sunsetArticle, eclipse2027Article, astronomicalEvents2027Article]
+const geminidArticle = article(
+  "geminid-meteor-shower", "Astronomy", 7, "2026-11-26",
+  "perseid-meteor-shower-night-sky.png", true,
+  { en: geminidMeteorShower.en, es: geminidMeteorShower.es, fr: geminidMeteorShower.en, it: geminidMeteorShower.en, de: geminidMeteorShower.en },
+)
+
+export const blogArticles = [...manualBlogArticles, ...generatedBlogArticles, sunsetArticle, eclipse2027Article, astronomicalEvents2027Article, geminidArticle]
 
 const evergreenArticleIds = [
   "sunset-quality-prediction-guide",
