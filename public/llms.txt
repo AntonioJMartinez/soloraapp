@@ -3,7 +3,6 @@
 > Solora is an Apple-platform app for planning sunrise, sunset, golden hour and sky photography. It brings solar timing, weather context, Sun-path maps and AR, saved locations, Moon phases and other sky-planning tools together.
 
 Official website: https://www.solora.app/
-Developer: Antonio Jose Martinez Sanchez
 App Store: https://apps.apple.com/app/id6502008343
 This directory was updated on November 26, 2026. The linked pages are the primary public references; this file is a navigation aid, not a live forecast or API.
 

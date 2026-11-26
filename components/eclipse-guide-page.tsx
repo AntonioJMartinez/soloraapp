@@ -65,7 +65,7 @@ export function EclipseGuidePage({
                 datePublished: "2026-06-09",
                 dateModified: "2026-06-09",
                 mainEntityOfPage: localizedUrl(locale, routePath),
-                author: { "@type": "Person", name: siteConfig.author },
+                author: { "@type": "Organization", name: siteConfig.author, url: siteConfig.url },
                 publisher: { "@type": "Organization", name: siteConfig.name },
               },
               {

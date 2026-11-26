@@ -225,7 +225,7 @@ export function Eclipse2026Landing({
       headline: title,
       description,
       image: absoluteUrl(`/${image}`),
-      author: { "@type": "Person", name: siteConfig.author },
+      author: { "@type": "Organization", name: siteConfig.author, url: siteConfig.url },
       publisher: {
         "@type": "Organization",
         name: siteConfig.name,

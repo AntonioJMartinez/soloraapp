@@ -60,7 +60,7 @@ const translations = {
       description: "Solora is an independent Apple-platform app for planning light, weather, and astronomical conditions.",
       sections: [
         { heading: "The product", paragraphs: ["Solora helps photographers and sky watchers plan sunrise, sunset, twilight, Moon conditions, Milky Way visibility, aurora opportunities, tides, weather, and astronomical events.", "The app includes map and AR path tools for the Sun, Moon, Milky Way, stars, planets, galaxies, nebulae, clusters, and meteor-shower radiants, alongside widgets, Live Activities, and Apple Watch support."] },
-        { heading: "The developer", paragraphs: ["Solora is created and maintained by Antonio Jose Martinez Sanchez as an independent product. Product capabilities described on this website are checked against the implementation in the Solora app repository."], links: [{ href: "/press-kit", label: "View the press kit" }, { href: "/contact", label: "Contact the developer" }] },
+        { heading: "The developer", paragraphs: ["Solora is created and maintained independently. Product capabilities described on this website are checked against the implementation in the Solora app repository."], links: [{ href: "/press-kit", label: "View the press kit" }, { href: "/contact", label: "Contact the developer" }] },
         { heading: "Editorial approach", paragraphs: ["Time-sensitive astronomy guides use primary sources where available and display update dates. Product claims avoid unverified accuracy, performance, or popularity figures."] },
       ],
     },
@@ -103,7 +103,7 @@ const translations = {
       description: "Solora es una app independiente para plataformas Apple que ayuda a planificar luz, meteorología y condiciones astronómicas.",
       sections: [
         { heading: "El producto", paragraphs: ["Solora ayuda a fotógrafos y observadores del cielo a planificar amanecer, atardecer, crepúsculo, Luna, Vía Láctea, auroras, mareas, meteorología y eventos astronómicos.", "La app incluye trayectorias en mapa y AR para Sol, Luna, Vía Láctea, estrellas, planetas, galaxias, nebulosas, cúmulos y radiantes de meteoros, además de widgets, Actividades en Directo y Apple Watch."] },
-        { heading: "El desarrollador", paragraphs: ["Solora está creada y mantenida por Antonio Jose Martinez Sanchez como producto independiente. Las funciones descritas en esta web se contrastan con la implementación del repositorio de la app."], links: [{ href: "/press-kit", label: "Ver kit de prensa" }, { href: "/contact", label: "Contactar con el desarrollador" }] },
+        { heading: "El desarrollador", paragraphs: ["Solora se crea y se mantiene de forma independiente. Las funciones descritas en esta web se contrastan con la implementación del repositorio de la app."], links: [{ href: "/press-kit", label: "Ver kit de prensa" }, { href: "/contact", label: "Contactar con el desarrollador" }] },
         { heading: "Criterio editorial", paragraphs: ["Las guías astronómicas sensibles al tiempo utilizan fuentes primarias cuando están disponibles y muestran la fecha de actualización. Se evitan cifras no verificadas de precisión, rendimiento o popularidad."] },
       ],
     },

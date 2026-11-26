@@ -107,7 +107,7 @@ export function BlogArticleTemplate({
       description,
       image: absoluteUrl(`/${image}`),
       author: {
-        "@type": "Person",
+        "@type": "Organization",
         name: siteConfig.author,
       },
       publisher: {

@@ -10,8 +10,7 @@ export const siteConfig = {
   icon: "/solora-app-icon.png",
   appStoreId: "6502008343",
   appStoreUrl: "https://apps.apple.com/app/id6502008343",
-  appStoreDeveloperUrl: "https://apps.apple.com/us/developer/antonio-jose-martinez-sanchez/id910881251",
-  author: "Antonio Jose Martinez Sanchez",
+  author: "Solora",
   twitterHandle: "@solora_app",
 } as const
 

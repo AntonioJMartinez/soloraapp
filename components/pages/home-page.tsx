@@ -132,8 +132,7 @@ export function HomePage({ locale }: HomePageProps) {
                 name: siteConfig.name,
                 url: `${siteConfig.url}/`,
                 logo: absoluteUrl(siteConfig.icon),
-                founder: { "@type": "Person", name: siteConfig.author },
-                sameAs: [siteConfig.appStoreUrl, siteConfig.appStoreDeveloperUrl],
+                sameAs: [siteConfig.appStoreUrl],
               },
               {
                 "@type": "WebSite",
@@ -166,7 +165,7 @@ export function HomePage({ locale }: HomePageProps) {
                 priceCurrency: "USD",
               },
               author: {
-                "@type": "Person",
+                "@type": "Organization",
                 name: siteConfig.author,
               },
               screenshot: onboardingScreens.map((screen) => absoluteUrl(`/${screen.image}`)),
