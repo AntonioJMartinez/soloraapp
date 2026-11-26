@@ -27,7 +27,7 @@ export const eclipse2027: { en: LocalizedBlogArticle; es: LocalizedBlogArticle }
     imageAlt: "Total solar eclipse with the solar corona around the dark Moon",
     sections: [
       { heading: "Where is the 2 August 2027 total eclipse visible in Spain?", paragraphs: [
-        "The total solar eclipse of Monday 2 August 2027 crosses the Strait of Gibraltar from west to east. According to Spain's Instituto Geográfico Nacional (IGN), the band of totality covers Ceuta, Melilla, almost all of the province of Cádiz, part of the province of Málaga and the southernmost areas of Granada and Almería. Totality happens in the morning, around 10:45–10:50 Spanish peninsular time (CEST, UTC+2).",
+        "The total solar eclipse of Monday 2 August 2027 crosses the Strait of Gibraltar from west to east. According to Spain's Instituto Geográfico Nacional (IGN), the band of totality covers Ceuta, Melilla, almost all of the province of Cádiz, much of the province of Málaga and the southernmost areas of Granada and Almería. Totality happens in the morning, around 10:45–10:50 Spanish peninsular time (CEST, UTC+2).",
         "Outside that band the eclipse is partial. The IGN states that the maximum obscuration will be at least 70% anywhere in Spain, from the north of the peninsula to the Canary Islands. Solora's calculation for Madrid gives about 86% of the Sun's disc covered at around 10:51.",
       ] },
       { heading: "Times and duration of totality by location", paragraphs: [
@@ -64,7 +64,7 @@ export const eclipse2027: { en: LocalizedBlogArticle; es: LocalizedBlogArticle }
     faqs: [
       { question: "What time is the 2027 eclipse in Spain?", answer: "Totality in Spain happens between about 10:44 and 10:50 CEST on Monday 2 August 2027, depending on location. The partial phase starts around 9:30 and ends before noon." },
       { question: "Where will the 2027 eclipse last longest in Spain?", answer: "Ceuta has the longest totality in Spanish territory, 4 minutes 48 seconds according to the IGN. On the peninsula, the Tarifa area is longest, at about 4 minutes 40 seconds by Solora's calculation." },
-      { question: "Will the 2027 eclipse be total in Madrid, Seville or Barcelona?", answer: "No. Only the far south (Cádiz, part of Málaga, the coast of Granada and Almería) plus Ceuta and Melilla see totality. The rest of Spain sees a deep partial eclipse of at least 70%." },
+      { question: "Will the 2027 eclipse be total in Madrid, Seville or Barcelona?", answer: "No. Only the far south (Cádiz, much of Málaga, the coast of Granada and Almería) plus Ceuta and Melilla see totality. The rest of Spain sees a deep partial eclipse of at least 70%." },
       { question: "Is it safe to look at the eclipse?", answer: "Only during totality. For every partial phase use certified ISO 12312-2 eclipse glasses or a proper solar filter on optics; sunglasses are not safe." },
     ],
     sources: eclipseSources,
@@ -83,7 +83,7 @@ export const eclipse2027: { en: LocalizedBlogArticle; es: LocalizedBlogArticle }
     imageAlt: "Eclipse total de Sol con la corona solar alrededor de la Luna",
     sections: [
       { heading: "¿Dónde se verá total el eclipse del 2 de agosto de 2027 en España?", paragraphs: [
-        "El eclipse total de Sol del lunes 2 de agosto de 2027 cruza el Estrecho de Gibraltar de oeste a este. Según el Instituto Geográfico Nacional (IGN), la franja de totalidad abarca Ceuta, Melilla, casi toda la provincia de Cádiz, parte de la de Málaga y las zonas más meridionales de Granada y Almería. La totalidad será por la mañana, hacia las 10:45–10:50 hora oficial peninsular.",
+        "El eclipse total de Sol del lunes 2 de agosto de 2027 cruza el Estrecho de Gibraltar de oeste a este. Según el Instituto Geográfico Nacional (IGN), la franja de totalidad abarca Ceuta, Melilla, casi toda la provincia de Cádiz, gran parte de la de Málaga y las zonas más meridionales de Granada y Almería. La totalidad será por la mañana, hacia las 10:45–10:50 hora oficial peninsular.",
         "Fuera de esa franja el eclipse será parcial. El IGN indica que el oscurecimiento máximo será de al menos el 70 % en cualquier punto de España, desde el norte peninsular hasta Canarias. El cálculo de Solora para Madrid da en torno a un 86 % del disco solar cubierto hacia las 10:51.",
       ] },
       { heading: "Hora y duración de la totalidad por localidad", paragraphs: [
@@ -120,7 +120,7 @@ export const eclipse2027: { en: LocalizedBlogArticle; es: LocalizedBlogArticle }
     faqs: [
       { question: "¿A qué hora es el eclipse de 2027 en España?", answer: "La totalidad en España ocurre entre las 10:44 y las 10:50 aproximadamente (hora oficial peninsular) del lunes 2 de agosto de 2027, según la localidad. La fase parcial empieza hacia las 9:30 y termina antes del mediodía." },
       { question: "¿Dónde durará más el eclipse de 2027 en España?", answer: "Ceuta tiene la totalidad más larga del territorio español, 4 minutos y 48 segundos según el IGN. En la península, la zona de Tarifa es la más larga, unos 4 minutos y 40 segundos según el cálculo de Solora." },
-      { question: "¿Será total en Madrid, Sevilla o Barcelona?", answer: "No. Solo el extremo sur (Cádiz, parte de Málaga, la costa de Granada y Almería) y Ceuta y Melilla verán la totalidad. El resto de España verá un eclipse parcial profundo, de al menos el 70 %." },
+      { question: "¿Será total en Madrid, Sevilla o Barcelona?", answer: "No. Solo el extremo sur (Cádiz, gran parte de Málaga, la costa de Granada y Almería) y Ceuta y Melilla verán la totalidad. El resto de España verá un eclipse parcial profundo, de al menos el 70 %." },
       { question: "¿Es seguro mirar el eclipse?", answer: "Solo durante la totalidad. En todas las fases parciales usa gafas certificadas ISO 12312-2 o un filtro solar adecuado en los instrumentos; las gafas de sol no protegen." },
     ],
     sources: eclipseSources.map((source) => source.label.startsWith("NASA") ? { ...source, label: "NASA: Seguridad al observar eclipses" } : source),

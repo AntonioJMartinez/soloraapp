@@ -133,7 +133,7 @@ export function HomePage({ locale }: HomePageProps) {
                 url: `${siteConfig.url}/`,
                 logo: absoluteUrl(siteConfig.icon),
                 founder: { "@type": "Person", name: siteConfig.author },
-                sameAs: [siteConfig.appStoreUrl],
+                sameAs: [siteConfig.appStoreUrl, siteConfig.appStoreDeveloperUrl],
               },
               {
                 "@type": "WebSite",
@@ -155,7 +155,7 @@ export function HomePage({ locale }: HomePageProps) {
               "@type": "MobileApplication",
               "@id": `${siteConfig.url}/#app`,
               name: siteConfig.name,
-              alternateName: ["Solora app", "Sunset Prediction AI : Solora"],
+              alternateName: ["Solora app", "Sunset Prediction AI : Solora", "Atardecer Amanecer : Solora"],
               publisher: { "@id": `${siteConfig.url}/#organization` },
               applicationCategory: "UtilitiesApplication",
               operatingSystem: ["iOS", "iPadOS", "watchOS", "macOS"],

@@ -112,6 +112,7 @@ export function BlogArticleTemplate({
       },
       publisher: {
         "@type": "Organization",
+        "@id": `${siteConfig.url}/#organization`,
         name: siteConfig.name,
         logo: {
           "@type": "ImageObject",

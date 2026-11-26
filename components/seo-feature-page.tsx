@@ -132,6 +132,7 @@ export function SeoFeaturePage({
             about: primaryKeyword,
             publisher: {
               "@type": "Organization",
+              "@id": `${siteConfig.url}/#organization`,
               name: siteConfig.name,
               logo: {
                 "@type": "ImageObject",

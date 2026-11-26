@@ -39,6 +39,7 @@ export function InfoPage({ locale, slug, eyebrow, title, description, updated, s
             inLanguage: locale,
             publisher: {
               "@type": "Organization",
+              "@id": `${siteConfig.url}/#organization`,
               name: siteConfig.name,
             },
           }),

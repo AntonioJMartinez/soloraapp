@@ -17,6 +17,17 @@ import { cn } from "@/lib/utils"
 
 import "./eclipse-landing.css"
 
+const next2027Notice = {
+  en: {
+    text: "This eclipse took place on 12 August 2026. The next total solar eclipse in Spain is on 2 August 2027.",
+    link: "Read the 2027 eclipse guide",
+  },
+  es: {
+    text: "Este eclipse fue el 12 de agosto de 2026. El próximo eclipse total de Sol en España será el 2 de agosto de 2027.",
+    link: "Lee la guía del eclipse de 2027",
+  },
+} as const
+
 /* Deterministic PRNG so the star field matches between server and client */
 function mulberry32(seed: number) {
   return function () {
@@ -262,6 +273,17 @@ export function Eclipse2026Landing({
         <SiteHeader locale={locale} />
 
         <main>
+          {/* Pointer to the next total eclipse (2 August 2027) */}
+          <aside className="border-b border-white/10 bg-[#FFD9A8]/10 px-6 py-3 text-center text-sm text-white/80">
+            {next2027Notice[locale === "es" ? "es" : "en"].text}{" "}
+            <Link
+              href={localizeAvailablePath(locale, "/blog/total-solar-eclipse-august-2027")}
+              className="font-medium text-[#FFD9A8] underline underline-offset-4 hover:text-white"
+            >
+              {next2027Notice[locale === "es" ? "es" : "en"].link}
+            </Link>
+          </aside>
+
           {/* Teaser hero */}
           <section className="relative flex flex-col items-center justify-center overflow-hidden px-6 py-16 md:min-h-[92svh] md:py-20">
             <Stars count={60} seed={5} className="opacity-70" />
